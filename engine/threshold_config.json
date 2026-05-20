@@ -1,0 +1,4 @@
+{
+  "threshold_minutes": 30,
+  "description": "特殊级抗菌药物审核-执行超时阈值配置"
+}
